@@ -127,9 +127,9 @@ Important rules:
 # ==========================================
 # 2. Create Supervisor
 # ==========================================
-
 def create_support_supervisor(
     llm: BaseChatModel,
+    checkpointer: Any = None,
 ) -> Any:
     """Create and compile the customer support supervisor."""
 
@@ -146,4 +146,7 @@ def create_support_supervisor(
         supervisor_name="support_supervisor",
     )
 
-    return supervisor_workflow.compile(name="support_supervisor")
+    return supervisor_workflow.compile(
+        name="support_supervisor",
+        checkpointer=checkpointer,
+    )

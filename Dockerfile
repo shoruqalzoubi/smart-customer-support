@@ -12,4 +12,4 @@ RUN pip install --no-cache-dir .
 
 COPY . .
 
-CMD ["python", "main.py"]
+CMD ["sh", "-c", "uvicorn api.main:app --host 0.0.0.0 --port ${PORT:-8000}"]

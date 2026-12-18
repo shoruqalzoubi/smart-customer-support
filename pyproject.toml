@@ -16,6 +16,8 @@ dependencies = [
     "langchain-core",
     "langgraph",
     "langgraph-supervisor",
+    "fastapi",
+    "uvicorn[standard]",
 
     # LLM Provider
     "langchain-groq",
