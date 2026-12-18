@@ -1,0 +1,14 @@
+
+services:
+  customer-support:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: smart-customer-support
+
+    env_file:
+      - .env
+
+    stdin_open: true
+    tty: true

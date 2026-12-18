@@ -1,0 +1,49 @@
+
+{
+  "data_source": "demo",
+  "notice": "These are sample orders for demonstration purposes, not live customer orders.",
+  "orders": [
+    {
+      "order_id": "ORD-1001",
+      "customer_id": "CUST-001",
+      "status": "shipped",
+      "total_amount": 799.99,
+      "items": [
+        {
+          "product_id": 1,
+          "title": "Samsung Galaxy Smartphone",
+          "quantity": 1,
+          "unit_price": 799.99
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1002",
+      "customer_id": "CUST-002",
+      "status": "processing",
+      "total_amount": 1299.99,
+      "items": [
+        {
+          "product_id": 2,
+          "title": "HP Pavilion Laptop",
+          "quantity": 1,
+          "unit_price": 1299.99
+        }
+      ]
+    },
+    {
+      "order_id": "ORD-1003",
+      "customer_id": "CUST-001",
+      "status": "delivered",
+      "total_amount": 149.99,
+      "items": [
+        {
+          "product_id": 3,
+          "title": "Wireless Headphones",
+          "quantity": 1,
+          "unit_price": 149.99
+        }
+      ]
+    }
+  ]
+}

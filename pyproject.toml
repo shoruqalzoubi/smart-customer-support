@@ -1,0 +1,58 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+
+[project]
+name = "smart-customer-support"
+version = "0.1.0"
+description = "A multi-agent AI customer support system for an electronics store."
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    # LangChain and LangGraph
+    "langchain",
+    "langchain-core",
+    "langgraph",
+    "langgraph-supervisor",
+
+    # LLM Provider
+    "langchain-groq",
+
+    # External Research
+    "langchain-tavily",
+
+    # Data Validation and Configuration
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+
+    # API Requests and Calculations
+    "requests",
+    "simpleeval",
+]
+
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "ruff",
+]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agents*", "core*", "infra*"]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+python_files = ["test_*.py"]
+
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
