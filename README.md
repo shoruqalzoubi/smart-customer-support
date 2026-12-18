@@ -366,4 +366,8 @@ Potential future enhancements include:
 
 Data Science & Artificial Intelligence Graduate
 
-[GitHub](https://github.com/shoru
+[GitHub](https://github.com/shoruqalzoubi)
+
+---
+
+*Built to explore multi-agent AI systems, intelligent task delegation, and full-stack AI application development.*
